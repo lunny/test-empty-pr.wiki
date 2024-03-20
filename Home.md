@@ -1,6 +1,6 @@
 Welcome to the test-empty-pr wiki!
 
 
-# test h1
+# 新页面
 
 ## test h2
